@@ -1,0 +1,10 @@
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\bin\Debug\lançamento_obliquo.exe.config
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\bin\Debug\lançamento_obliquo.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\bin\Debug\lançamento_obliquo.pdb
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.csproj.AssemblyReference.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.Form1.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.Properties.Resources.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.csproj.GenerateResource.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.csproj.CoreCompileInputs.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\lançamento_obliquo\lançamento_obliquo\obj\Debug\lançamento_obliquo.pdb
