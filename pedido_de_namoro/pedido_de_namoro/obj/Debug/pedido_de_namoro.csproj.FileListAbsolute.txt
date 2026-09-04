@@ -1,0 +1,10 @@
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\bin\Debug\pedido_de_namoro.exe.config
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\bin\Debug\pedido_de_namoro.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\bin\Debug\pedido_de_namoro.pdb
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.csproj.AssemblyReference.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.Form1.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.Properties.Resources.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.csproj.GenerateResource.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.csproj.CoreCompileInputs.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\pedido_de_namoro\pedido_de_namoro\obj\Debug\pedido_de_namoro.pdb
