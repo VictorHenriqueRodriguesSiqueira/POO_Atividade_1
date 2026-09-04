@@ -1,0 +1,10 @@
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\bin\Debug\cara_ou_coroa.exe.config
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\bin\Debug\cara_ou_coroa.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\bin\Debug\cara_ou_coroa.pdb
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.csproj.AssemblyReference.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.Form1.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.Properties.Resources.resources
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.csproj.GenerateResource.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.csproj.CoreCompileInputs.cache
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.exe
+C:\Users\fdwes\OneDrive\Desktop\Unifesp\POO\cara_ou_coroa\cara_ou_coroa\obj\Debug\cara_ou_coroa.pdb
